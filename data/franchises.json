@@ -1,0 +1,12 @@
+[
+  { "id": "fran_1", "name": "Jujutsu Kaisen", "nameJp": "呪術廻戦", "itemCount": 124, "coverImageUrl": "/src/assets/images/franchise_jjk.webp", "themeColor": "var(--clr-primary)" },
+  { "id": "fran_2", "name": "Demon Slayer", "nameJp": "鬼滅の刃", "itemCount": 352, "coverImageUrl": "/src/assets/images/franchise_ds.webp", "themeColor": "var(--clr-accent)" },
+  { "id": "fran_3", "name": "Spy x Family", "nameJp": "SPY×FAMILY", "itemCount": 89, "coverImageUrl": "/src/assets/images/franchise_sxf.webp", "themeColor": "var(--clr-gold)" },
+  { "id": "fran_4", "name": "One Piece", "nameJp": "ワンピース", "itemCount": 512, "coverImageUrl": "/src/assets/images/franchise_op.webp", "themeColor": "var(--clr-primary)" },
+  { "id": "fran_5", "name": "Chainsaw Man", "nameJp": "チェンソーマン", "itemCount": 67, "coverImageUrl": "/src/assets/images/franchise_csm.webp", "themeColor": "var(--clr-accent)" },
+  { "id": "fran_6", "name": "Bleach", "nameJp": "BLEACH", "itemCount": 145, "coverImageUrl": "/src/assets/images/franchise_bleach.webp", "themeColor": "var(--clr-primary)" },
+  { "id": "fran_7", "name": "Evangelion", "nameJp": "エヴァンゲリオン", "itemCount": 420, "coverImageUrl": "/src/assets/images/franchise_eva.webp", "themeColor": "var(--clr-accent)" },
+  { "id": "fran_8", "name": "Gundam", "nameJp": "ガンダム", "itemCount": 890, "coverImageUrl": "/src/assets/images/franchise_gundam.webp", "themeColor": "var(--clr-primary)" },
+  { "id": "fran_9", "name": "Naruto", "nameJp": "NARUTO -ナルト-", "itemCount": 310, "coverImageUrl": "/src/assets/images/franchise_naruto.webp", "themeColor": "var(--clr-gold)" },
+  { "id": "fran_10", "name": "Attack on Titan", "nameJp": "進撃の巨人", "itemCount": 115, "coverImageUrl": "/src/assets/images/franchise_aot.webp", "themeColor": "var(--clr-primary)" }
+]

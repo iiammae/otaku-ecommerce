@@ -1,0 +1,141 @@
+[
+  {
+    "id": "jujutsu_cats_1776245734698",
+    "seriesName": "Jujutsu Kaisen Goodnight Cats Blind Box",
+    "franchise": "Jujutsu Kaisen",
+    "price": 950,
+    "totalFigures": 6,
+    "hasSecret": true,
+    "probabilities": [
+      {
+        "tier": "COMMON",
+        "percentage": 80
+      },
+      {
+        "tier": "RARE",
+        "percentage": 15
+      },
+      {
+        "tier": "SECRET",
+        "percentage": 5
+      }
+    ],
+    "boxImageUrl": "/src/assets/images/blind-boxes/jujutsu_cats_1776245734698_1.jpg",
+    "possibleItems": [
+      "/src/assets/images/blind-boxes/jujutsu_cats_1776245734698_2.jpg",
+      "/src/assets/images/blind-boxes/jujutsu_cats_1776245734698_3.jpg",
+      "/src/assets/images/blind-boxes/jujutsu_cats_1776245734698_4.jpg",
+      "/src/assets/images/blind-boxes/jujutsu_cats_1776245734698_5.jpg",
+      "/src/assets/images/blind-boxes/jujutsu_cats_1776245734698_6.jpg",
+      "/src/assets/images/blind-boxes/jujutsu_cats_1776245734698_7.jpg"
+    ]
+  },
+  {
+    "id": "real_box_3",
+    "seriesName": "My Hero Academia Premium Blind Box",
+    "franchise": "My Hero Academia",
+    "price": 890,
+    "totalFigures": 2,
+    "hasSecret": true,
+    "probabilities": [
+      {
+        "tier": "COMMON",
+        "percentage": 80
+      },
+      {
+        "tier": "RARE",
+        "percentage": 15
+      },
+      {
+        "tier": "SECRET",
+        "percentage": 5
+      }
+    ],
+    "boxImageUrl": "/src/assets/images/blind-boxes/real_box_3_main.jpg",
+    "possibleItems": [
+      "/src/assets/images/blind-boxes/real_box_3_item_0.jpg",
+      "/src/assets/images/blind-boxes/real_box_3_item_1.jpg"
+    ]
+  },
+  {
+    "id": "real_box_2",
+    "seriesName": "Spy x Family Premium Blind Box",
+    "franchise": "Spy x Family",
+    "price": 750,
+    "totalFigures": 2,
+    "hasSecret": true,
+    "probabilities": [
+      {
+        "tier": "COMMON",
+        "percentage": 80
+      },
+      {
+        "tier": "RARE",
+        "percentage": 15
+      },
+      {
+        "tier": "SECRET",
+        "percentage": 5
+      }
+    ],
+    "boxImageUrl": "/src/assets/images/blind-boxes/real_box_2_main.jpg",
+    "possibleItems": [
+      "/src/assets/images/blind-boxes/real_box_2_item_0.jpg",
+      "/src/assets/images/blind-boxes/real_box_2_item_1.jpg"
+    ]
+  },
+  {
+    "id": "real_box_1",
+    "seriesName": "One Piece Premium Blind Box",
+    "franchise": "One Piece",
+    "price": 950,
+    "totalFigures": 2,
+    "hasSecret": true,
+    "probabilities": [
+      {
+        "tier": "COMMON",
+        "percentage": 80
+      },
+      {
+        "tier": "RARE",
+        "percentage": 15
+      },
+      {
+        "tier": "SECRET",
+        "percentage": 5
+      }
+    ],
+    "boxImageUrl": "/src/assets/images/blind-boxes/real_box_1_main.jpg",
+    "possibleItems": [
+      "/src/assets/images/blind-boxes/real_box_1_item_0.jpg",
+      "/src/assets/images/blind-boxes/real_box_1_item_1.jpg"
+    ]
+  },
+  {
+    "id": "real_box_0",
+    "seriesName": "Jujutsu Kaisen Premium Blind Box",
+    "franchise": "Jujutsu Kaisen",
+    "price": 850,
+    "totalFigures": 2,
+    "hasSecret": true,
+    "probabilities": [
+      {
+        "tier": "COMMON",
+        "percentage": 80
+      },
+      {
+        "tier": "RARE",
+        "percentage": 15
+      },
+      {
+        "tier": "SECRET",
+        "percentage": 5
+      }
+    ],
+    "boxImageUrl": "/src/assets/images/blind-boxes/real_box_0_main.jpg",
+    "possibleItems": [
+      "/src/assets/images/blind-boxes/real_box_0_item_0.jpg",
+      "/src/assets/images/blind-boxes/real_box_0_item_1.jpg"
+    ]
+  }
+]

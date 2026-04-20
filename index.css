@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: var(--clr-primary);
+  --color-primary-dim: var(--clr-primary-dim);
+  --color-primary-glow: var(--clr-primary-glow);
+  --color-accent: var(--clr-accent);
+  --color-accent-dim: var(--clr-accent-dim);
+  --color-accent-glow: var(--clr-accent-glow);
+  --color-gold: var(--clr-gold);
+  --color-gold-dim: var(--clr-gold-dim);
+  --color-gold-glow: var(--clr-gold-glow);
+  --color-bg: var(--clr-bg);
+  --color-surface: var(--clr-surface);
+  --color-border: var(--clr-border);
+  --color-border-hover: var(--clr-border-hover);
+  --color-text: var(--clr-text);
+  --color-muted: var(--clr-muted);
+  --color-dim: var(--clr-dim);
+  
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+
+  --radius-card: var(--radius-card);
+  --radius-sm: var(--radius-sm);
+  --radius-pill: var(--radius-pill);
+}
+
+:root {
+  --clr-bg: #0F172A;
+  --clr-surface: rgba(255, 255, 255, 0.05);
+  --clr-border: rgba(255, 255, 255, 0.1);
+  --clr-border-hover: rgba(255, 255, 255, 0.2);
+  --clr-primary: #06B6D4;
+  --clr-primary-dim: rgba(6, 182, 212, 0.15);
+  --clr-primary-glow: rgba(6, 182, 212, 0.35);
+  --clr-accent: #E879F9;
+  --clr-accent-dim: rgba(232, 121, 249, 0.12);
+  --clr-accent-glow: rgba(232, 121, 249, 0.35);
+  --clr-gold: #FBBF24;
+  --clr-gold-dim: rgba(251, 191, 36, 0.15);
+  --clr-gold-glow: rgba(251, 191, 36, 0.35);
+  --clr-text: #F1F5F9;
+  --clr-muted: #94A3B8;
+  --clr-dim: #475569;
+  --radius-card: 16px;
+  --radius-pill: 9999px;
+  --radius-sm: 8px;
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --shadow-glow-cyan: 0 0 24px rgba(6, 182, 212, 0.4);
+  --shadow-glow-magenta: 0 0 24px rgba(232, 121, 249, 0.4);
+  --shadow-glow-gold: 0 0 24px rgba(251, 191, 36, 0.4);
+}
+
+@layer base {
+  body {
+    background-color: var(--clr-bg);
+    color: var(--clr-text);
+    font-family: var(--font-body);
+    margin: 0;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+    background-attachment: fixed;
+    background-image: url('data:image/svg+xml;utf8,<svg width="24" height="40" viewBox="0 0 24 40" xmlns="http://www.w3.org/2000/svg"><path d="M0 40c5.523 0 10-4.477 10-10 0-5.52-4.477-10-10-10v-5c8.284 0 15 6.716 15 15 0 8.28-6.716 15-15 15v5zm24-20c-5.523 0-10-4.477-10-10 0-5.52 4.477-10 10-10V0c-8.284 0-15 6.716-15 15 0 8.28 6.716 15 15 15v-5z" fill="%23ffffff" fill-opacity="0.03" fill-rule="evenodd"/></svg>');
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    top: -10%;
+    left: -10%;
+    width: 70%;
+    height: 70%;
+    background: radial-gradient(circle at 20% 20%, rgba(6, 182, 212, 0.15) 0%, transparent 70%);
+    filter: blur(100px);
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.8;
+  }
+
+  body::after {
+    content: "";
+    position: fixed;
+    bottom: -10%;
+    right: -10%;
+    width: 70%;
+    height: 70%;
+    background: radial-gradient(circle at 80% 80%, rgba(232, 121, 249, 0.15) 0%, transparent 70%);
+    filter: blur(100px);
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.8;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    background: var(--clr-surface);
+    border: 1px solid var(--clr-border);
+    backdrop-filter: blur(12px);
+    border-radius: var(--radius-card);
+    transition: all 0.3s var(--ease-spring);
+  }
+  
+  .glass-panel:hover {
+    border-color: var(--clr-border-hover);
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  /* Design Standard Buttons */
+  .btn-primary {
+    @apply px-8 py-4 rounded-full font-bold font-mono tracking-wider uppercase transition-all duration-300;
+    background-color: var(--clr-primary);
+    color: var(--clr-bg);
+    box-shadow: var(--shadow-glow-cyan);
+  }
+  
+  .btn-primary:hover {
+    @apply scale-[1.02];
+    background-color: var(--clr-accent);
+    color: var(--clr-bg);
+    box-shadow: var(--shadow-glow-magenta);
+  }
+}
+
+@layer utilities {
+  .styled-scrollbar::-webkit-scrollbar {
+    height: 16px;
+  }
+  .styled-scrollbar::-webkit-scrollbar-track {
+    background: var(--clr-surface);
+    border: 1px solid var(--clr-border-hover);
+    border-radius: 999px;
+  }
+  .styled-scrollbar::-webkit-scrollbar-thumb {
+    background-color: var(--clr-primary);
+    border-radius: 999px;
+    border: 4px solid transparent; 
+    background-clip: padding-box;
+  }
+  .styled-scrollbar::-webkit-scrollbar-thumb:hover {
+    background-color: var(--clr-accent);
+  }
+}
